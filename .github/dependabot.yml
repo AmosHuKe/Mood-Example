@@ -17,5 +17,8 @@ updates:
       codeql-action:
         patterns:
           - "github/codeql-action/*"
+      flutter-actions:
+        patterns:
+          - "flutter-actions/setup-flutter*"
     cooldown:
       default-days: 7
