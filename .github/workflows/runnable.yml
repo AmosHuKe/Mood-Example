@@ -19,19 +19,21 @@ on:
     paths-ignore:
       - '**.md'
 
-env:
-  FLUTTER_VERSION: '3.50.0'
-
 jobs:
   code-analysis:
     name: 'Code Analysis'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 #v7.0.1
-      - uses: flutter-actions/setup-flutter@adb607ae976a9e00473569facfc69813c637a060 #4.3
+      - name: Read Flutter version from pubspec.yaml
+        id: flutter-version
+        uses: flutter-actions/setup-flutter/version-file@0e3ac53a5126c46be01612423cf26b5d59018adc #v5.0
+        with:
+          path: pubspec.yaml
+      - uses: flutter-actions/setup-flutter@0e3ac53a5126c46be01612423cf26b5d59018adc #v5.0
         with:
           channel: stable
-          version: ${{ env.FLUTTER_VERSION }}
+          version: ${{ steps.flutter-version.outputs.version }}
           cache-sdk: true
       - name: Prepare dependencies
         run: |
@@ -57,10 +59,15 @@ jobs:
   #       with:
   #         distribution: 'zulu'
   #         java-version: '17'
-  #     - uses: flutter-actions/setup-flutter@adb607ae976a9e00473569facfc69813c637a060 #4.3
+  #     - name: Read Flutter version from pubspec.yaml
+  #       id: flutter-version
+  #       uses: flutter-actions/setup-flutter/version-file@0e3ac53a5126c46be01612423cf26b5d59018adc #5.0
+  #       with:
+  #         path: pubspec.yaml
+  #     - uses: flutter-actions/setup-flutter@0e3ac53a5126c46be01612423cf26b5d59018adc #5.0
   #       with:
   #         channel: stable
-  #         version: ${{ env.FLUTTER_VERSION }}
+  #         version: ${{ steps.flutter-version.outputs.version }}
   #         cache-sdk: true
   #     - name: Prepare dependencies
   #       run: |
@@ -106,10 +113,15 @@ jobs:
         with:
           distribution: 'zulu'
           java-version: '17'
-      - uses: flutter-actions/setup-flutter@adb607ae976a9e00473569facfc69813c637a060 #4.3
+      - name: Read Flutter version from pubspec.yaml
+        id: flutter-version
+        uses: flutter-actions/setup-flutter/version-file@0e3ac53a5126c46be01612423cf26b5d59018adc #5.0
+        with:
+          path: pubspec.yaml
+      - uses: flutter-actions/setup-flutter@0e3ac53a5126c46be01612423cf26b5d59018adc #5.0
         with:
           channel: stable
-          version: ${{ env.FLUTTER_VERSION }}
+          version: ${{ steps.flutter-version.outputs.version }}
           cache-sdk: true
       - name: Prepare dependencies
         run: |
