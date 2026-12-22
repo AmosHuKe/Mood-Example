@@ -1,5 +1,5 @@
 # 1.9.15 (Unreleased)
-- [升级] Flutter 3.50.0，Package 升级及适配
+- [升级] Flutter 3.50.4，Package 升级及适配
 
 # 1.9.14
 - [升级] Flutter 3.47.4，Package 升级及适配

@@ -58,25 +58,20 @@ jobs:
     steps:
     - name: Checkout repository
       uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 #v7.0.1
+      with:
+        persist-credentials: false
     - name: Set up Java
       if: matrix.language == 'java-kotlin'
       uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 #v6.3.0
       with:
         distribution: 'zulu'
         java-version: '17'
-    - name: Read Flutter version from pubspec.yaml
-      if: matrix.build-mode == 'manual'
-      id: flutter-version
-      uses: flutter-actions/setup-flutter/version-file@0e3ac53a5126c46be01612423cf26b5d59018adc #v5.0
-      with:
-        path: pubspec.yaml
-    - name: Set up Flutter
-      if: matrix.build-mode == 'manual'
-      uses: flutter-actions/setup-flutter@0e3ac53a5126c46be01612423cf26b5d59018adc #v5.0
+    - uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc #v2.24.0
       with:
         channel: stable
-        version: ${{ steps.flutter-version.outputs.version }}
-        cache-sdk: true
+        flutter-version-file: pubspec.yaml
+        cache: true
+        pub-cache: false
     - name: Flutter pub get
       if: matrix.build-mode == 'manual'
       run: flutter pub get

@@ -25,16 +25,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 #v7.0.1
-      - name: Read Flutter version from pubspec.yaml
-        id: flutter-version
-        uses: flutter-actions/setup-flutter/version-file@0e3ac53a5126c46be01612423cf26b5d59018adc #v5.0
         with:
-          path: pubspec.yaml
-      - uses: flutter-actions/setup-flutter@0e3ac53a5126c46be01612423cf26b5d59018adc #v5.0
+          persist-credentials: false
+      - uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc #v2.24.0
         with:
           channel: stable
-          version: ${{ steps.flutter-version.outputs.version }}
-          cache-sdk: true
+          flutter-version-file: pubspec.yaml
+          cache: true
+          pub-cache: false
       - name: Prepare dependencies
         run: |
           flutter --version
@@ -55,20 +53,18 @@ jobs:
   #       api-level: [31, 35]
   #   steps:
   #     - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 #v7.0.1
+  #       with:
+  #         persist-credentials: false
   #     - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 #v6.3.0
   #       with:
   #         distribution: 'zulu'
   #         java-version: '17'
-  #     - name: Read Flutter version from pubspec.yaml
-  #       id: flutter-version
-  #       uses: flutter-actions/setup-flutter/version-file@0e3ac53a5126c46be01612423cf26b5d59018adc #5.0
-  #       with:
-  #         path: pubspec.yaml
-  #     - uses: flutter-actions/setup-flutter@0e3ac53a5126c46be01612423cf26b5d59018adc #5.0
+  #     - uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc #v2.24.0
   #       with:
   #         channel: stable
-  #         version: ${{ steps.flutter-version.outputs.version }}
-  #         cache-sdk: true
+  #         flutter-version-file: pubspec.yaml
+  #         cache: true
+  #         pub-cache: false
   #     - name: Prepare dependencies
   #       run: |
   #         flutter --version
@@ -109,20 +105,18 @@ jobs:
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 #v7.0.1
+        with:
+          persist-credentials: false
       - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 #v6.3.0
         with:
           distribution: 'zulu'
           java-version: '17'
-      - name: Read Flutter version from pubspec.yaml
-        id: flutter-version
-        uses: flutter-actions/setup-flutter/version-file@0e3ac53a5126c46be01612423cf26b5d59018adc #5.0
-        with:
-          path: pubspec.yaml
-      - uses: flutter-actions/setup-flutter@0e3ac53a5126c46be01612423cf26b5d59018adc #5.0
+      - uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc #v2.24.0
         with:
           channel: stable
-          version: ${{ steps.flutter-version.outputs.version }}
-          cache-sdk: true
+          flutter-version-file: pubspec.yaml
+          cache: true
+          pub-cache: false
       - name: Prepare dependencies
         run: |
           dart --version

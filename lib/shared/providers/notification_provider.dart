@@ -1,4 +1,6 @@
 import 'package:awesome_notifications/awesome_notifications.dart';
+import 'package:awesome_notifications_schedules/awesome_notifications_schedules.dart'
+    show NotificationCalendar;
 import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -92,13 +94,15 @@ class NotificationProvider extends ChangeNotifier {
         actionType: .Default,
         category: .Event,
       ),
-      schedule: NotificationCalendar(
-        second: 0, // 当秒到达 0 时将会通知，意味着每个分钟的整点会通知
-        timeZone: localTimeZone,
-        allowWhileIdle: true,
-        preciseAlarm: true,
-        repeats: true,
-      ),
+      extensions: [
+        NotificationCalendar(
+          second: 0, // 当秒到达 0 时将会通知，意味着每个分钟的整点会通知
+          timeZone: localTimeZone,
+          allowWhileIdle: true,
+          preciseAlarm: true,
+          repeats: true,
+        ),
+      ],
     );
   }
 

@@ -15,6 +15,7 @@
 		97C146FC1CF9000F007C117D /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 97C146FA1CF9000F007C117D /* Main.storyboard */; };
 		97C146FE1CF9000F007C117D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 97C146FD1CF9000F007C117D /* Assets.xcassets */; };
 		97C147011CF9000F007C117D /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 97C146FF1CF9000F007C117D /* LaunchScreen.storyboard */; };
+		B013433130DABC3800EC837D /* FlutterGeneratedPluginSwiftPackage in Frameworks */ = {isa = PBXBuildFile; productRef = B013433030DABC3800EC837D /* FlutterGeneratedPluginSwiftPackage */; };
 		B050DF5E2873418A00A346E3 /* JavaScriptCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B050DF5D2873418A00A346E3 /* JavaScriptCore.framework */; };
 		B050DF60287341A500A346E3 /* CoreMedia.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B050DF5F287341A500A346E3 /* CoreMedia.framework */; };
 		B050DF62287341B200A346E3 /* MediaPlayer.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B050DF61287341B200A346E3 /* MediaPlayer.framework */; };
@@ -57,7 +58,6 @@
 		B0F1B9F42F73C4BD00A0E779 /* UniMPAppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F1B9EF2F73C4BD00A0E779 /* UniMPAppDelegate.swift */; };
 		B0F1B9F52F73C4BD00A0E779 /* UniMPRegistrant.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F1B9F02F73C4BD00A0E779 /* UniMPRegistrant.swift */; };
 		B0F1B9F62F73C4BD00A0E779 /* UniMPMethodChannel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0F1B9E92F73C4BD00A0E779 /* UniMPMethodChannel.swift */; };
-		B616C03E9E4846235953725C /* Pods_Runner.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 24D75A4867E21F4D8EC6144B /* Pods_Runner.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -76,7 +76,6 @@
 /* Begin PBXFileReference section */
 		1498D2321E8E86230040F4C2 /* GeneratedPluginRegistrant.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = GeneratedPluginRegistrant.h; sourceTree = "<group>"; };
 		1498D2331E8E89220040F4C2 /* GeneratedPluginRegistrant.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GeneratedPluginRegistrant.m; sourceTree = "<group>"; };
-		24D75A4867E21F4D8EC6144B /* Pods_Runner.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Runner.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		3B3967151E833CAA004F5970 /* AppFrameworkInfo.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = AppFrameworkInfo.plist; path = Flutter/AppFrameworkInfo.plist; sourceTree = "<group>"; };
 		74858FAD1ED2DC5600515810 /* Runner-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Runner-Bridging-Header.h"; sourceTree = "<group>"; };
 		74858FAE1ED2DC5600515810 /* AppDelegate.swift */ = {isa = PBXFileReference; fileEncoding = 4; indentWidth = 2; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; tabWidth = 2; };
@@ -206,9 +205,6 @@
 		B0F1B9ED2F73C4BD00A0E779 /* UniMPManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UniMPManager.swift; sourceTree = "<group>"; };
 		B0F1B9EF2F73C4BD00A0E779 /* UniMPAppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UniMPAppDelegate.swift; sourceTree = "<group>"; };
 		B0F1B9F02F73C4BD00A0E779 /* UniMPRegistrant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UniMPRegistrant.swift; sourceTree = "<group>"; };
-		C429AC3F28CC388AD08ED084 /* Pods-Runner.profile.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Runner.profile.xcconfig"; path = "Target Support Files/Pods-Runner/Pods-Runner.profile.xcconfig"; sourceTree = "<group>"; };
-		EF743FA46B52FD98F6790631 /* Pods-Runner.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Runner.debug.xcconfig"; path = "Target Support Files/Pods-Runner/Pods-Runner.debug.xcconfig"; sourceTree = "<group>"; };
-		FB8F409CEF35D533357A4FD7 /* Pods-Runner.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Runner.release.xcconfig"; path = "Target Support Files/Pods-Runner/Pods-Runner.release.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -229,6 +225,7 @@
 				B06146AE2E2E341F00EBC908 /* libSDWebImage.a in Frameworks */,
 				B06146AF2E2E341F00EBC908 /* storage.framework in Frameworks */,
 				B050DF7E2873424800A346E3 /* libiconv.tbd in Frameworks */,
+				B013433130DABC3800EC837D /* FlutterGeneratedPluginSwiftPackage in Frameworks */,
 				B050DF7C2873423F00A346E3 /* AddressBook.framework in Frameworks */,
 				B050DF7A2873423500A346E3 /* CoreLocation.framework in Frameworks */,
 				B050DF782873422D00A346E3 /* AssetsLibrary.framework in Frameworks */,
@@ -245,7 +242,6 @@
 				B050DF62287341B200A346E3 /* MediaPlayer.framework in Frameworks */,
 				B050DF5E2873418A00A346E3 /* JavaScriptCore.framework in Frameworks */,
 				B050DF60287341A500A346E3 /* CoreMedia.framework in Frameworks */,
-				B616C03E9E4846235953725C /* Pods_Runner.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -272,7 +268,6 @@
 				B050DF61287341B200A346E3 /* MediaPlayer.framework */,
 				B050DF5F287341A500A346E3 /* CoreMedia.framework */,
 				B050DF5D2873418A00A346E3 /* JavaScriptCore.framework */,
-				24D75A4867E21F4D8EC6144B /* Pods_Runner.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -280,9 +275,6 @@
 		957EA363FC0276A474975310 /* Pods */ = {
 			isa = PBXGroup;
 			children = (
-				EF743FA46B52FD98F6790631 /* Pods-Runner.debug.xcconfig */,
-				FB8F409CEF35D533357A4FD7 /* Pods-Runner.release.xcconfig */,
-				C429AC3F28CC388AD08ED084 /* Pods-Runner.profile.xcconfig */,
 			);
 			path = Pods;
 			sourceTree = "<group>";
@@ -528,7 +520,6 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 97C147051CF9000F007C117D /* Build configuration list for PBXNativeTarget "Runner" */;
 			buildPhases = (
-				C3DDE47622BA3DAAB3CB7CCF /* [CP] Check Pods Manifest.lock */,
 				9740EEB61CF901F6004384FC /* Run Script */,
 				97C146EA1CF9000F007C117D /* Sources */,
 				97C146EB1CF9000F007C117D /* Frameworks */,
@@ -543,6 +534,7 @@
 			name = Runner;
 			packageProductDependencies = (
 				78A3181F2AECB46A00862997 /* FlutterGeneratedPluginSwiftPackage */,
+				B013433030DABC3800EC837D /* FlutterGeneratedPluginSwiftPackage */,
 			);
 			productName = Runner;
 			productReference = 97C146EE1CF9000F007C117D /* Runner.app */;
@@ -573,7 +565,7 @@
 			);
 			mainGroup = 97C146E51CF9000F007C117D;
 			packageReferences = (
-				781AD8BC2B33823900A9FFBB /* XCLocalSwiftPackageReference "Flutter/ephemeral/Packages/FlutterGeneratedPluginSwiftPackage" */,
+				B013432F30DABC3800EC837D /* XCLocalSwiftPackageReference "Flutter/ephemeral/Packages/FlutterGeneratedPluginSwiftPackage" */,
 			);
 			productRefGroup = 97C146EF1CF9000F007C117D /* Products */;
 			projectDirPath = "";
@@ -638,28 +630,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
 			shellScript = "/bin/sh \"$FLUTTER_ROOT/packages/flutter_tools/bin/xcode_backend.sh\" build\n";
-		};
-		C3DDE47622BA3DAAB3CB7CCF /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-Runner-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
 		};
 /* End PBXShellScriptBuildPhase section */
 
@@ -917,8 +887,8 @@
 				MTL_ENABLE_DEBUG_INFO = NO;
 				ONLY_ACTIVE_ARCH = NO;
 				SDKROOT = iphoneos;
-				SUPPORTED_PLATFORMS = iphoneos;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				SWIFT_OPTIMIZATION_LEVEL = "-O";
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -946,7 +916,7 @@
 					"$(PROJECT_DIR)/Runner/UniMPSDK/Core/Libs",
 				);
 				INFOPLIST_FILE = Runner/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -1007,7 +977,7 @@
 					"$(PROJECT_DIR)/Runner/UniMPSDK/Core/Libs",
 				);
 				INFOPLIST_FILE = Runner/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -1073,7 +1043,7 @@
 /* End XCConfigurationList section */
 
 /* Begin XCLocalSwiftPackageReference section */
-		781AD8BC2B33823900A9FFBB /* XCLocalSwiftPackageReference "Flutter/ephemeral/Packages/FlutterGeneratedPluginSwiftPackage" */ = {
+		B013432F30DABC3800EC837D /* XCLocalSwiftPackageReference "Flutter/ephemeral/Packages/FlutterGeneratedPluginSwiftPackage" */ = {
 			isa = XCLocalSwiftPackageReference;
 			relativePath = Flutter/ephemeral/Packages/FlutterGeneratedPluginSwiftPackage;
 		};
@@ -1081,6 +1051,10 @@
 
 /* Begin XCSwiftPackageProductDependency section */
 		78A3181F2AECB46A00862997 /* FlutterGeneratedPluginSwiftPackage */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FlutterGeneratedPluginSwiftPackage;
+		};
+		B013433030DABC3800EC837D /* FlutterGeneratedPluginSwiftPackage */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = FlutterGeneratedPluginSwiftPackage;
 		};

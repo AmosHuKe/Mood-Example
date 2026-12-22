@@ -46,7 +46,9 @@ class LocalAuthUtils {
             signInHint: '',
             cancelButton: appL10n.app_setting_security_localauth_cancel,
           ),
-          IOSAuthMessages(cancelButton: appL10n.app_setting_security_localauth_cancel),
+          IOSAuthMessages(
+            localizedFallbackTitle: appL10n.app_setting_security_localauth_signIntitle,
+          ),
         ],
       );
       return didAuthenticate;
